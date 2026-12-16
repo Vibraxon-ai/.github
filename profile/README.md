@@ -1,4 +1,4 @@
-# .github# Vibraxon
+# Vibraxon
 
 **Unified Multi-Model AI API for Product Teams & SaaS Companies**
 
