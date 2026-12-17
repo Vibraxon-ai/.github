@@ -59,3 +59,4 @@ curl -sS "[https://vibraxon.ai/v1/chat/completions](https://vibraxon.ai/v1/chat/
 | **API Quick Start** | Base URL, Bearer auth, and first request check | [`vibraxon.ai/docs/quickstart`](https://vibraxon.ai/docs/quickstart) |
 | **API Reference** | Endpoints, request headers, and response formats | [`vibraxon.ai/docs/api-reference`](https://vibraxon.ai/docs/api-reference) |
 | **Model & Endpoint Guide** | Protocol compatibility across Chat, Messages, and Gemini | [`vibraxon.ai/docs/model-guide`](
+**Official Profiles:** [Website](https://vibraxon.ai/) · [GitHub](https://github.com/Vibraxon-ai) · [X (@Vibraxonai)](https://x.com/Vibraxonai) · [DEV Community](https://dev.to/vibraxonai) · [F6S](https://www.f6s.com/vibraxon)
