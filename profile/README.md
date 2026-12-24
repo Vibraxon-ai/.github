@@ -32,11 +32,11 @@ Vibraxon is a unified AI model API gateway operated by **Vibraxon Limited** (Hon
 
 ```bash
 # 1. Verify the model IDs enabled for your API key
-curl -sS "[https://vibraxon.ai/v1/models](https://vibraxon.ai/v1/models)" \
+curl -sS "https://api.vibraxon.ai/v1/models" \
   -H "Authorization: Bearer $VIBRAXON_API_KEY"
 
 # 2. Send a minimal OpenAI-compatible chat request
-curl -sS "[https://vibraxon.ai/v1/chat/completions](https://vibraxon.ai/v1/chat/completions)" \
+curl -sS "https://api.vibraxon.ai/v1/chat/completions" \
   -H "Authorization: Bearer $VIBRAXON_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
